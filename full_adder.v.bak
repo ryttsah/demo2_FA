@@ -1,0 +1,29 @@
+/*
+================================================================
+                        FULL ADDER
+================================================================
+Description: 1-bit full adder using gate-level modeling
+             Sum = A XOR B XOR Cin
+             Cout = (A AND B) OR (Cin AND (A XOR B))
+================================================================
+*/
+
+module full_adder(sum, cout, A, B, cin);
+    
+    // Ports
+    input A, B, cin;
+    output sum, cout;
+    
+    // Internal nets
+    wire w1, w2, w3, w4;
+    
+    // Sum calculation: A XOR B XOR Cin
+    xor u1(w1, A, B);      // w1 = A XOR B
+    xor u2(sum, w1, cin);  // sum = w1 XOR cin
+    
+    // Carry-out calculation
+    and u3(w2, A, B);      // w2 = A AND B
+    and u4(w3, w1, cin);   // w3 = (A XOR B) AND cin
+    or  u5(cout, w2, w3);  // cout = w2 OR w3
+    
+endmodule
