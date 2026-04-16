@@ -10,49 +10,49 @@ z2
 cModel Technology
 dC:/intelFPGA/20.1
 vdemo2_FA
-Z0 !s110 1776307383
+!s110 1776308754
 !i10b 1
 !s100 l`=nQ[7hJ8<k20Aoc3DmP2
-Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
 ID6[VzgW?_;ge]4FY3COOF0
-Z2 VDg1SIo80bB@j0V0VzS_@n1
-Z3 dC:/FPGA_Demo/TO9/demo2_FA
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/FPGA_Demo/TO9/demo2_FA
 w1776307141
 8C:/FPGA_Demo/TO9/demo2_FA/full_adder.v
 FC:/FPGA_Demo/TO9/demo2_FA/full_adder.v
-!i122 7
+!i122 11
 L0 17 11
-Z4 OV;L;2020.1;71
+Z3 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z5 !s108 1776307383.000000
+Z4 !s108 1776308753.000000
 !s107 C:/FPGA_Demo/TO9/demo2_FA/full_adder.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_Demo/TO9/demo2_FA/full_adder.v|
 !i113 1
-Z6 o-work work
-Z7 tCvgOpt 0
+Z5 o-work work
+Z6 tCvgOpt 0
 ndemo2_@f@a
 vtestbench
-R0
+!s110 1776308753
 !i10b 1
 !s100 8K8g7gAM65gGCimd`R7^B1
-R1
+R0
 Id@78^5kY3>Ikgihj73HBY1
+R1
 R2
-R3
 w1776307341
 8C:/FPGA_Demo/TO9/demo2_FA/FAtestbench.v
 FC:/FPGA_Demo/TO9/demo2_FA/FAtestbench.v
-!i122 6
+!i122 10
 L0 3 33
-R4
+R3
 r1
 !s85 0
 31
-R5
+R4
 !s107 C:/FPGA_Demo/TO9/demo2_FA/FAtestbench.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_Demo/TO9/demo2_FA/FAtestbench.v|
 !i113 1
+R5
 R6
-R7
