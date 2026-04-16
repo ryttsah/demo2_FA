@@ -1,12 +1,12 @@
 onerror {resume}
 quietly WaveActivateNextPane {} 0
-add wave -noupdate /testbench/a
-add wave -noupdate /testbench/b
+add wave -noupdate /testbench/A
+add wave -noupdate /testbench/B
 add wave -noupdate /testbench/cin
 add wave -noupdate /testbench/sum
 add wave -noupdate /testbench/cout
 TreeUpdate [SetDefaultTree]
-WaveRestoreCursors {{Cursor 1} {28 ps} 0}
+WaveRestoreCursors {{Cursor 1} {70 ps} 0}
 quietly wave cursor active 1
 configure wave -namecolwidth 150
 configure wave -valuecolwidth 100
