@@ -1,9 +1,6 @@
-# Compile of FAtestbench.v was successful.
-# Compile of full_adder.v was successful.
-# 2 compiles, 0 failed with no errors.
 vsim work.testbench
 # vsim work.testbench 
-# Start time: 13:20:56 on Apr 13,2026
+# Start time: 10:22:34 on Apr 16,2026
 # Loading work.testbench
 # Loading work.demo2_FA
 add wave -position end  sim:/testbench/a
@@ -12,5 +9,4 @@ add wave -position end  sim:/testbench/cin
 add wave -position end  sim:/testbench/sum
 add wave -position end  sim:/testbench/cout
 run -all
-# End time: 13:24:56 on Apr 13,2026, Elapsed time: 0:04:00
-# Errors: 0, Warnings: 2
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/FPGA_Demo/TO9/demo2_FA/wave.do
